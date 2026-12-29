@@ -16,7 +16,7 @@ const jetbrainsMono = JetBrains_Mono({
   weight: ["400", "500"],
 });
 
-const siteUrl = "https://jaylieow.dev";
+const siteUrl = "https://jay-portfolio-eta-blush.vercel.app";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
