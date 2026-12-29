@@ -4,9 +4,14 @@ const stackGroups = [
     items: ["Java", "JavaScript/TypeScript", "C++", "SQL", "Python"],
   },
   {
+    title: "AI / LLM",
+    items: ["RAG", "Embeddings", "Vector search (pgvector)", "Gemini API", "Prompt design", "LLM evaluation"],
+  },
+  {
     title: "Frameworks",
     items: [
       "Spring Boot",
+      "Spring Cloud",
       "React.js",
       "Next.js",
       "Google Web Toolkit (GWT)",
@@ -20,6 +25,8 @@ const stackGroups = [
       "RESTful APIs",
       "Apache Kafka",
       "Apache Camel",
+      "Oracle",
+      "MySQL",
       "PostgreSQL",
       "Supabase",
     ],

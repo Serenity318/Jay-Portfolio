@@ -4,30 +4,36 @@ type Project = {
   name: string;
   description: string;
   tags: string[];
-  repoUrl: string;
+  repoUrl?: string;
 };
 
 const projects: Project[] = [
   {
-    name: "Construction Material Logistics Platform",
+    name: "Tax Q&A Assistant with RAG",
     description:
-      "Architected a full-stack Next.js and Supabase PostgreSQL application to digitize B2B material ordering. Designed complex database schemas and frontend interfaces to manage logistics for active commercial construction sites.",
-    tags: ["Next.js", "Supabase", "PostgreSQL", "TypeScript"],
-    repoUrl: "https://github.com/jaylieow/construction-material-logistics",
+      "Take-home case study: a CRM with an assistant that answers Malaysian e-Invoice, income tax and SST questions from five official documents, with page-level citations. On a 10-question evaluation, 6 of 7 answerable questions were fully correct and all 3 out-of-scope questions were refused.",
+    tags: ["RAG", "Gemini", "pgvector", "Next.js", "TypeScript"],
+    repoUrl: "https://github.com/Serenity318/Case_Study",
   },
   {
     name: "GLStudio_Webapp",
     description:
       "Developed and deployed a React and Supabase application to run end-to-end operations for a service agency. Engineered frontend components, database logic, and authentication roles to manage customer service operations, live order listings, and financial settlement tracking.",
     tags: ["React", "Supabase", "Auth", "PostgreSQL"],
-    repoUrl: "https://github.com/jaylieow/GLStudio_Webapp",
+    repoUrl: "https://github.com/Serenity318/GLStudio_Webapp",
   },
   {
-    name: "Auction Expected Value (EV) Strategy Calculator",
+    name: "Construction Material Logistics Platform",
     description:
-      "Engineered a custom Python data modeling script to calculate complex expected values across dynamic auction venues. Automated statistical bidding strategies to maximize return on investment.",
-    tags: ["Python", "Data Modeling", "Statistics"],
-    repoUrl: "https://github.com/jaylieow/auction-ev-calculator",
+      "Contributed to a full-stack Next.js and Supabase PostgreSQL application that digitizes material ordering for construction sites, working on parts of the database schema and frontend.",
+    tags: ["Next.js", "Supabase", "PostgreSQL", "TypeScript"],
+  },
+  {
+    name: "Game Auction Bid Calculator",
+    description:
+      "Built a Python (pandas) command-line tool that estimates the value of in-game auction lots from revealed clues and recommends a bid each round.",
+    tags: ["Python", "pandas", "CLI"],
+    repoUrl: "https://github.com/Serenity318/game-auction-bid-calculator",
   },
 ];
 
@@ -38,7 +44,7 @@ export default function Projects() {
         Technical Projects
       </h2>
 
-      <div className="mt-8 grid grid-cols-1 gap-6 md:grid-cols-3">
+      <div className="mt-8 grid grid-cols-1 gap-6 md:grid-cols-2">
         {projects.map((project) => (
           <article
             key={project.name}
@@ -49,6 +55,7 @@ export default function Projects() {
                 <h3 className="text-base font-semibold text-foreground">
                   {project.name}
                 </h3>
+                {project.repoUrl && (
                 <a
                   href={project.repoUrl}
                   target="_blank"
@@ -58,6 +65,7 @@ export default function Projects() {
                 >
                   <GitHubIcon className="h-5 w-5" />
                 </a>
+                )}
               </div>
               <p className="mt-3 text-sm leading-relaxed text-muted">
                 {project.description}
@@ -75,6 +83,7 @@ export default function Projects() {
               ))}
             </div>
 
+            {project.repoUrl && (
             <a
               href={project.repoUrl}
               target="_blank"
@@ -84,6 +93,7 @@ export default function Projects() {
               View repository
               <ExternalLinkIcon className="h-3.5 w-3.5" />
             </a>
+            )}
           </article>
         ))}
       </div>

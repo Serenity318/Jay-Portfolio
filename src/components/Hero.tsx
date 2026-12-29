@@ -33,10 +33,7 @@ export default function Hero() {
       </h2>
 
       <p className="mt-6 max-w-2xl text-base leading-relaxed text-muted sm:text-lg">
-        Full-Stack Software Engineer specializing in scalable enterprise
-        microservices and high-performance web applications. Proven track
-        record of architecting decoupled backend systems, migrating legacy
-        infrastructure, and deploying robust data interchange pipelines.
+        Full-stack software engineer moving into AI engineering, with over a year of Java/Spring Boot and React work on port logistics, e-procurement and payment systems, including an internship. Recently built and evaluated a retrieval-augmented (RAG) Q&amp;A system over Malaysian tax documents.
       </p>
 
       <div className="mt-8 flex items-center gap-4">

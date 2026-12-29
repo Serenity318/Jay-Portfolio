@@ -9,17 +9,17 @@ const jobs: Job[] = [
   {
     role: "Full-Stack Software Engineer",
     company: "DJava Factory Sdn Bhd",
-    period: "Jan 2026 – Present",
+    period: "Jan 2026 – Dec 2026",
     highlights: [
-      "Engineered a decoupled Kafka fan-out architecture replacing monolithic batch processing, reducing data latency and ensuring high fault tolerance for dynamic EDIFACT file generation (COPARN, APERAK, COARRI).",
-      "Performed critical code audits and database logic updates within the scss-gatein software system. Resolved complex container size mapping issues across 10-foot to 45-foot container types, successfully maintaining 100% core system uptime.",
+      "Contributed to a Kafka fan-out architecture in Java and Spring Boot that replaces monolithic batch processing for EDIFACT file generation (COPARN, APERAK, COARRI).",
+      "Performed critical code audits and database logic updates within the scss-gatein software system. Resolved complex container size mapping issues across 10-foot to 45-foot container types.",
       "Configured AWS EC2 instances, managed UAT environment data migrations, and resolved critical containerization bugs during a system migration to JasperReports 7 within a Linux Docker environment.",
       "Developed native microservice endpoints dynamically aggregating relational entity data into secure, downloadable ZIP/PDF reports, utilizing cryptographic hashing to obfuscate sensitive supplier data.",
     ],
   },
   {
     role: "Software Engineer (Internship)",
-    company: "Revenue Harvest Sdn Bhd",
+    company: "DJava Factory Sdn Bhd (client: Revenue Harvest)",
     period: "Sept 2025 – Jan 2026",
     highlights: [
       "Delivered full-stack features by building React.js interfaces and scaling secure transactional backend APIs via Spring Boot, ensuring strict data integrity for consumer onboarding and payment authorization flows.",
@@ -38,7 +38,7 @@ export default function Experience() {
 
       <ol className="mt-8 space-y-8 border-l border-border pl-6">
         {jobs.map((job) => (
-          <li key={job.company} className="relative">
+          <li key={job.period} className="relative">
             <span
               aria-hidden="true"
               className="absolute -left-[27px] top-1.5 h-2.5 w-2.5 rounded-full border-2 border-accent bg-background"
